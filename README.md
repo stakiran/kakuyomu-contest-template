@@ -1,0 +1,2 @@
+# kakuyomu-contest-template
+カクヨムコン12用の小説をAIと一緒につくるためのリポジトリテンプレ
