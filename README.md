@@ -1,2 +1,2 @@
-# kakuyomu-contest-template
-カクヨムコン12用の小説をAIと一緒につくるためのリポジトリテンプレ
+# ★reponame、略称のローマ字とかがいいかも
+★作品名
